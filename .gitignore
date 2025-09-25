@@ -1,0 +1,8 @@
+.venv/
+.streamlit/
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
